@@ -1,3 +1,5 @@
+![Bannière de MC - Gestion des commandes](docs/banniere.png)
+
 # MC - Gestion des commandes
 
 ## 📋 Description
